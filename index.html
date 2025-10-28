@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Loopstudios landing page</title>
+  </head>
+  <body class="font-[alata]">
+    <!-- HERO SECTION AND NAVBAR -->
+    <section
+      class="bg-[url('./images/mobile/image-hero.jpg')] md:bg-[url('./images/desktop/image-hero.jpg')] bg-cover bg-center h-[50rem] max-md:h-[30rem]"
+    >
+      <!-- NAV -->
+      <nav class="flex justify-between items-center px-5 py-5">
+        <img src="./images/logo.svg" alt="" />
+        <ul class="text-white flex space-x-5 max-md:hidden">
+          <li class="hover:underline transition duration-300">
+            <a href="#">About</a>
+          </li>
+          <li class="hover:underline transition duration-300">
+            <a href="#">Careers</a>
+          </li>
+          <li class="hover:underline transition duration-300">
+            <a href="#">Events</a>
+          </li>
+          <li class="hover:underline transition duration-300">
+            <a href="#">Products</a>
+          </li>
+          <li class="hover:underline transition duration-300">
+            <a href="#">Support</a>
+          </li>
+        </ul>
+        <!-- HAMBURGER BUTTON -->
+        <div class="md:hidden">
+          <img
+            src="./images/icon-hamburger.svg"
+            alt=""
+            class="cursor-pointer"
+            id="ham-btn"
+          />
+        </div>
+      </nav>
+
+      <!-- MOBILE NAV MENU  -->
+      <div
+        class="fixed bg-black inset-0 z-1000 p-8 text-white -translate-x-full transition-all duration-400 opacity-0"
+        id="menu"
+      >
+        <div class="flex justify-between items-center">
+          <img src="./images/logo.svg" alt="" />
+          <div class="flex">
+            <img
+              src="./images/icon-close.svg"
+              alt=""
+              class="cursor-pointer"
+              id="close-btn"
+            />
+          </div>
+        </div>
+        <ul class="mt-[10rem] uppercase text-2xl leading-relaxed space-y-5">
+          <li><a href="#">about</a></li>
+          <li><a href="#">careers</a></li>
+          <li><a href="#">events</a></li>
+          <li><a href="#">products</a></li>
+          <li><a href="#">support</a></li>
+        </ul>
+      </div>
+
+      <div
+        class="border border-white w-[40rem] max-md:w-[80%] max-md: h-40 relative top-32 left-10 p-8"
+      >
+        <p
+          class="uppercase text-white text-5xl max-md:text-2xl max-md:text-left"
+        >
+          immersive experiences that deliver
+        </p>
+      </div>
+    </section>
+    <!-- SECTION -->
+    <section class="py-20 px-5 h-[50rem] overflow-hidden container mx-auto">
+      <div class="flex justify-center items-center max-md:flex-col relative">
+        <!-- INTERACTIVE IMAGES -->
+        <div class="">
+          <img
+            src="./images/mobile/image-interactive.jpg"
+            alt=""
+            class="block md:hidden w-full"
+          />
+          <img
+            src="./images/desktop/image-interactive.jpg"
+            alt=""
+            class="max-md:hidden w-full"
+          />
+        </div>
+        <div
+          class="bg-white w-[40rem] h-80 text-center absolute right-[-2rem] top-50 px-10 max-md:px-0 max-md:block max-md:text-center max-md:static"
+        >
+          <h1 class="text-3xl max-md:text-xl mt-15 font-[Josefin_Sans]">
+            THE LEADER IN INTERACTIVE VR
+          </h1>
+          <p class="text-gray-500 py-10 max-md:px-40">
+            Founded in 2011, Loopstudios has been producing world-class virtual
+            reality projects for some of the best companies around the globe.
+            Our award-winning creations have transformed businesses through
+            digital experiences that bind to their brand.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- OUR CREATIONS SECTION -->
+    <section class="py-8 px-2 font-[Josefin_Sans] container mx-auto">
+      <div class="flex justify-between items-center max-md:block">
+        <h1 class="text-3xl max-md:text-2xl text-gray-600 max-md:text-center">
+          OUR CREATIONS
+        </h1>
+        <button
+          class="border px-4 py-2 max-md:hidden cursor-pointer hover:bg-black hover:text-white transition duration-300"
+        >
+          SEE ALL
+        </button>
+      </div>
+      <!-- IMAGES -->
+      <div class="grid md:grid-cols-4 space-y-5 mt-5 uppercase">
+        <!-- first image -->
+        <div class="relative">
+          <img
+            src="./images/desktop/image-deep-earth.jpg"
+            alt=""
+            class="max-md:hidden hover:opacity-[0.7] transition duration-300 cursor-pointer"
+          />
+          <img
+            src="./images/mobile/image-deep-earth.jpg"
+            alt=""
+            class="md:hidden"
+          />
+          <p class="text-white text-2xl absolute bottom-5 px-4 opacity-[0.8]">
+            Deep Earth
+          </p>
+        </div>
+        <!-- second image -->
+        <div class="relative">
+          <img
+            src="./images/desktop/image-night-arcade.jpg"
+            alt=""
+            class="max-md:hidden hover:opacity-[0.7] transition duration-300 cursor-pointer"
+          />
+          <img
+            src="./images/mobile/image-night-arcade.jpg"
+            alt=""
+            class="md:hidden"
+          />
+          <p class="text-white text-2xl absolute bottom-5 px-4 opacity-[0.8]">
+            Night Arcade
+          </p>
+        </div>
+        <!-- third image -->
+        <div class="relative">
+          <img
+            src="./images/desktop/image-soccer-team.jpg"
+            alt=""
+            class="max-md:hidden hover:opacity-[0.7] transition duration-300 cursor-pointer"
+          />
+          <img
+            src="./images/mobile/image-soccer-team.jpg"
+            alt=""
+            class="md:hidden"
+          />
+          <p class="text-white text-2xl absolute bottom-5 px-4 opacity-[0.8]">
+            Soccer Team VR
+          </p>
+        </div>
+        <!-- fourth image -->
+        <div class="relative">
+          <img
+            src="./images/desktop/image-grid.jpg"
+            alt=""
+            class="max-md:hidden hover:opacity-[0.7] transition duration-300 cursor-pointer"
+          />
+          <img src="./images/mobile/image-grid.jpg" alt="" class="md:hidden" />
+          <p class="text-white text-2xl absolute bottom-5 px-4 opacity-[0.8]">
+            The Grid
+          </p>
+        </div>
+        <!-- fifth image -->
+        <div class="relative">
+          <img
+            src="./images/desktop/image-from-above.jpg"
+            alt=""
+            class="max-md:hidden hover:opacity-[0.7] transition duration-300 cursor-pointer"
+          />
+          <img
+            src="./images/mobile/image-from-above.jpg"
+            alt=""
+            class="md:hidden"
+          />
+          <p class="text-white text-2xl absolute bottom-5 px-4 opacity-[0.8]">
+            From up above VR
+          </p>
+        </div>
+        <!-- sixth image -->
+        <div class="relative">
+          <img
+            src="./images/desktop/image-pocket-borealis.jpg"
+            alt=""
+            class="max-md:hidden hover:opacity-[0.7] transition duration-300 cursor-pointer"
+          />
+          <img
+            src="./images/mobile/image-pocket-borealis.jpg"
+            alt=""
+            class="md:hidden"
+          />
+          <p class="text-white text-2xl absolute bottom-5 px-4 opacity-[0.8]">
+            Pocket Borealis
+          </p>
+        </div>
+        <!-- seventh image -->
+        <div class="relative">
+          <img
+            src="./images/desktop/image-curiosity.jpg"
+            alt=""
+            class="max-md:hidden hover:opacity-[0.7] transition duration-300 cursor-pointer"
+          />
+          <img
+            src="./images/mobile/image-curiosity.jpg"
+            alt=""
+            class="md:hidden"
+          />
+          <p class="text-white text-2xl absolute bottom-5 px-4 opacity-[0.8]">
+            The Curiousity
+          </p>
+        </div>
+        <!-- eight image -->
+        <div class="relative">
+          <img
+            src="./images/desktop/image-fisheye.jpg"
+            alt=""
+            class="max-md:hidden hover:opacity-[0.7] transition duration-300 cursor-pointer"
+          />
+          <img
+            src="./images/mobile/image-fisheye.jpg"
+            alt=""
+            class="md:hidden"
+          />
+          <p class="text-white text-2xl absolute bottom-5 px-4 opacity-[0.8]">
+            make it fisheye
+          </p>
+        </div>
+      </div>
+      <div class="flex justify-center">
+        <button class="border px-6 py-2 mt-8 mx-auto md:hidden">SEE ALL</button>
+      </div>
+    </section>
+    <!-- FOOTER -->
+    <footer
+      class="bg-black py-15 max-md:py-12 px-8 text-white flex items-center justify-between max-md:flex-col"
+    >
+      <div class="max-md:block max-md:text-center">
+        <img src="./images/logo.svg" alt="" class="w-30" />
+        <ul class="flex space-x-4 mt-2 max-md:block max-md:space-y-5">
+          <li class="hover:underline transition duration-300">
+            <a href="#">About</a>
+          </li>
+          <li class="hover:underline transition duration-300">
+            <a href="#">Careers</a>
+          </li>
+          <li class="hover:underline transition duration-300">
+            <a href="#">Events</a>
+          </li>
+          <li class="hover:underline transition duration-300">
+            <a href="#">Products</a>
+          </li>
+          <li class="hover:underline transition duration-300">
+            <a href="#">Support</a>
+          </li>
+        </ul>
+      </div>
+      <div class="max-md:mt-5 max-md:mx-text-center max-md:gap-6">
+        <div class="flex gap-4 max-md:justify-center">
+          <img src="./images/icon-facebook.svg" alt="" class="cursor-pointer" />
+          <img src="./images/icon-twitter.svg" alt="" class="cursor-pointer" />
+          <img
+            src="./images/icon-pinterest.svg"
+            alt=""
+            class="cursor-pointer"
+          />
+          <img
+            src="./images/icon-instagram.svg"
+            alt=""
+            class="cursor-pointer"
+          />
+        </div>
+        <p class="mt-2 text-gray-300 max-md:py-4">
+          © 2021 Loopstudios. All rights reserved.
+        </p>
+      </div>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>
